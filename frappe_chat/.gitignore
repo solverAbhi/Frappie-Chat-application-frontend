@@ -1,45 +1,71 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
-
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# ========================
+# Dart / Flutter
+# ========================
 .dart_tool/
-.flutter-plugins-dependencies
+.packages
 .pub-cache/
 .pub/
-/build/
-/coverage/
+build/
 
-# Symbolication related
-app.*.symbols
+# Environment files
+.env
+.env.*
 
-# Obfuscation related
-app.*.map.json
+# ========================
+# Flutter specific
+# ========================
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-plugins-dependencies.lock
+.flutter-plugins-dependencies.json
+.flutter-plugins-dependencies.yaml
+.flutter-plugins-dependencies.xml
+flutter_export_environment.sh
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Generated files
+lib/generated_plugin_registrant.dart
+
+# ========================
+# Android
+# ========================
+android/.gradle/
+android/.idea/
+android/build/
+android/local.properties
+android/key.properties
+
+# Keystore files (VERY IMPORTANT)
+*.jks
+*.keystore
+
+# ========================
+# iOS (safe even if Android-only)
+# ========================
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/App.framework
+ios/Flutter/engine
+ios/Flutter/flutter_export_environment.sh
+
+# ========================
+# IDEs
+# ========================
+.idea/
+.vscode/
+*.iml
+
+# ========================
+# Logs & misc
+# ========================
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# ========================
+# Coverage
+# ========================
+coverage/
